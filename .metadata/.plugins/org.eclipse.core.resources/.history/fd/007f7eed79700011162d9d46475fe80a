@@ -1,0 +1,12 @@
+package com.java.basics.exception;
+
+public class NestedTryCatch_Main {
+
+	public static void main(String[] args) {
+		
+		NestedTryCatch n1=new NEstedTryCatch();
+		n1.displayException();
+
+	}
+
+}

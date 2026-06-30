@@ -1,0 +1,45 @@
+package com.java.basics;
+
+import java.util.Arrays;
+
+//public class Update_element {
+
+	//public static void main(String[] args) {
+		
+		//int [] arr = {21,13,11,4,5,10,35};
+		//int pos = 2;
+		//int element = 7;
+		//arr[pos] = element;
+		//for(int i=0;i<arr.length;i++)
+		{
+			//System.out.print(arr[i] +" ");
+		}
+			
+			
+
+	//}
+
+//}
+
+public static void Update_element(int arr[],int size,int pos,int newVal)
+{
+	if(pos<0 || pos>size)
+	{
+		
+		System.out.println("invalid position");
+	}
+	else
+	{
+		arr[pos]=newVal;
+		System.out.println("updated data :"+pos +newVal);
+
+		
+	}
+}
+public static void main(String[] args)
+{
+	int arr[] = {2,4,6,8,10};
+	updateElement.updaeElement(arr,arr.length,3,77);
+	System.out.println(Arrays.toString(arr));
+
+}

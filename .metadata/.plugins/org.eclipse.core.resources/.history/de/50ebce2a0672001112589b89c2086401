@@ -1,0 +1,10 @@
+package com.java.basics.exception;
+
+public class InSufficientFunds extends Exception {
+	InSufficientFunds(String str)
+	{
+		super(str);
+	}
+	
+
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=Inheritance/C:\/Program Files\/Java\/jdk-17\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/17\/docs\/api\/=/=/module=/true=/&lt;java.lang(Object.class[Object" modifiers="33" timestamp="1779872227275"/>
+    <typeInfo handle="=Inheritance/src&lt;com.java.inheritance{Grandparent.java[Grandparent" modifiers="1" timestamp="1781516420910"/>
+    <typeInfo handle="=Inheritance/src&lt;com.java.inheritance{Employee.java[Employee" modifiers="1" timestamp="1781604234387"/>
+    <typeInfo handle="=Inheritance/src&lt;com.java.inheritance{Abstractclass.java[Abstractclass" modifiers="1025" timestamp="1781776753333"/>
+    <typeInfo handle="=Inheritance/src&lt;com.java.inheritance{Shape.java[Shape" modifiers="1" timestamp="1781518441565"/>
+    <typeInfo handle="=Inheritance/src&lt;com.java.inheritance{Rectangle1.java[Rectangle1" modifiers="1" timestamp="1781859023780"/>
+    <typeInfo handle="=OOPSProject/src&lt;com.java.oops.basics{Circle.java[Circle" modifiers="513" timestamp="1781947872747"/>
+    <typeInfo handle="=OOPSProject/src&lt;com.java.oops.basics{Triangle.java[Triangle" modifiers="513" timestamp="1781948007385"/>
+    <typeInfo handle="=ExceptionHandling/C:\/Program Files\/Java\/jdk-17\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/17\/docs\/api\/=/=/module=/true=/&lt;java.lang(Exception.class[Exception" modifiers="33" timestamp="1779872227275"/>
+</typeInfoHistroy>

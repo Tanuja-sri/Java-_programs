@@ -1,0 +1,13 @@
+package com.java.basics.exception;
+
+public class UserDefined_main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		UserDefinedException u1 = new UserDefinedException();
+		u1.CheckStatus();
+
+	}
+
+}

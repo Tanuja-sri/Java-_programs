@@ -1,0 +1,12 @@
+package com.java.basics.exception;
+
+public class ThrowDemo_Main {
+
+	public static void main(String[] args) {
+		
+		ThrowDemo t1 = new ThrowDemo();
+		ThrowDemo.displayException();
+
+	}
+
+}
